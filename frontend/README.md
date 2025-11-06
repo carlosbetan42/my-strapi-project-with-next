@@ -42,3 +42,5 @@ pnpx shadcn@latest add card label input button
 
 pnpx create-strapi-app@latest
 pnpm approve-builds
+pnpm strapi --help
+pnpm strapi transfer
